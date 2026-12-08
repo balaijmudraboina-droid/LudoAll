@@ -4,6 +4,7 @@
   "bundles": [
     { "id": "atlases", "file": "atlases_v1.enc" },
     { "id": "audio", "file": "audio_v1.enc" },
+    { "id": "boards", "file": "boards_v1.enc" },
     { "id": "backgrounds", "file": "backgrounds_v1.enc" },
     { "id": "dice_skins", "file": "dice_skins_v1.enc" },
     { "id": "misc", "file": "misc_v1.enc" },
