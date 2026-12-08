@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "baseUrl": "https://raw.githubusercontent.com/balaijmudraboina-droid/LudoAll/main/",
+  "bundles": [
+    { "id": "atlases", "file": "atlases_v1.enc" },
+    { "id": "audio", "file": "audio_v1.enc" },
+    { "id": "backgrounds", "file": "backgrounds_v1.enc" },
+    { "id": "dice_skins", "file": "dice_skins_v1.enc" },
+    { "id": "misc", "file": "misc_v1.enc" },
+    { "id": "ui_badges", "file": "ui_badges_v1.enc" }
+  ]
+}
