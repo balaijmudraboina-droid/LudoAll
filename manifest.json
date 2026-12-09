@@ -1,12 +1,12 @@
 {
-  "version": 3,
+  "version": 4,
   "baseUrl": "https://raw.githubusercontent.com/balaijmudraboina-droid/LudoAll/main/",
   "bundles": [
     { "id": "assets", "file": "assets_v1.enc" },
     { "id": "audio", "file": "audio_v1.enc" },
-    { "id": "home", "file": "home_v1.enc" },
+    { "id": "home", "file": "home_v2.enc" },
     { "id": "boards", "file": "boards_v1.enc" },
-    { "id": "backgrounds", "file": "backgrounds_v3.enc" },
+    { "id": "backgrounds", "file": "backgrounds_v4.enc" },
     { "id": "dice_skins", "file": "dice_skins_v1.enc" },
     { "id": "in_game", "file": "in_game_v1.enc" }
   ]
