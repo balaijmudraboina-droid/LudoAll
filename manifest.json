@@ -6,7 +6,6 @@
     { "id": "audio", "file": "audio_v1.enc" },
     { "id": "home", "file": "home_v2.enc" },
     { "id": "boards", "file": "boards_v1.enc" },
-    { "id": "backgrounds", "file": "background_v4.enc" },
     { "id": "dice_skins", "file": "dice_skins_v1.enc" },
     { "id": "in_game", "file": "in_game_v1.enc" }
   ]
